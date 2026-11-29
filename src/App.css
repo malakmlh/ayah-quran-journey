@@ -1,0 +1,974 @@
+/* =========================================================
+   AYAH HOME — PREMIUM QURAN UI
+========================================================= */
+
+.home-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 80% 5%,
+      rgba(196, 157, 73, 0.10),
+      transparent 28%
+    ),
+    #f7f5ef;
+  color: #18352b;
+  overflow: hidden;
+}
+
+/* ================= NAV ================= */
+
+.home-nav {
+  height: 78px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(247, 245, 239, 0.88);
+  border-bottom: 1px solid rgba(24, 53, 43, 0.08);
+  backdrop-filter: blur(18px);
+  position: relative;
+  z-index: 20;
+}
+
+.home-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+}
+
+.home-logo-mark {
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+  background: #173d30;
+  color: #d8b86a;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 22px rgba(23, 61, 48, 0.16);
+}
+
+.home-logo strong {
+  display: block;
+  font-size: 15px;
+  letter-spacing: 0.18em;
+  color: #173d30;
+}
+
+.home-logo span {
+  display: block;
+  margin-top: 2px;
+  font-size: 9px;
+  color: #7d887f;
+  letter-spacing: 0.04em;
+}
+
+.home-nav-links {
+  display: flex;
+  gap: 7px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.home-nav-links button {
+  border: 0;
+  background: transparent;
+  padding: 9px 18px;
+  border-radius: 100px;
+  color: #778179;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.home-nav-links button:hover,
+.home-nav-links button.active {
+  background: #e7eee9;
+  color: #173d30;
+}
+
+.nav-hifz-button {
+  border: 1px solid rgba(23, 61, 48, 0.14);
+  background: white;
+  color: #173d30;
+  border-radius: 100px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.nav-hifz-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(23, 61, 48, 0.10);
+}
+
+/* ================= HERO ================= */
+
+.home-hero {
+  min-height: 610px;
+  padding: 90px 9% 75px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 70px;
+  position: relative;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #9b7732;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  margin-bottom: 23px;
+}
+
+.hero-content h1 {
+  margin: 0;
+  font-size: clamp(58px, 6.3vw, 92px);
+  line-height: 0.91;
+  letter-spacing: -0.065em;
+  font-weight: 800;
+  color: #173d30;
+}
+
+.hero-content h1 span {
+  color: #b18a42;
+}
+
+.hero-content > p {
+  max-width: 510px;
+  margin: 30px 0 28px;
+  color: #6c756f;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.primary-home-button,
+.secondary-home-button {
+  border-radius: 13px;
+  padding: 14px 19px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.primary-home-button {
+  border: 0;
+  background: #173d30;
+  color: white;
+  box-shadow: 0 14px 30px rgba(23, 61, 48, 0.20);
+}
+
+.primary-home-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 35px rgba(23, 61, 48, 0.27);
+}
+
+.secondary-home-button {
+  border: 1px solid rgba(23, 61, 48, 0.14);
+  background: rgba(255,255,255,0.65);
+  color: #173d30;
+}
+
+.secondary-home-button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.hero-mini-stats {
+  margin-top: 46px;
+  display: flex;
+  gap: 35px;
+}
+
+.hero-mini-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hero-mini-stats strong {
+  font-size: 19px;
+  color: #173d30;
+}
+
+.hero-mini-stats span {
+  font-size: 10px;
+  color: #919891;
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+}
+
+/* ================= HERO QURAN ================= */
+
+.hero-quran-card {
+  width: min(410px, 100%);
+  justify-self: center;
+  aspect-ratio: 0.79;
+  padding: 13px;
+  border-radius: 31px;
+  background: linear-gradient(
+    145deg,
+    #d9bd77,
+    #9f7b38
+  );
+  box-shadow:
+    0 30px 70px rgba(45, 52, 38, 0.20),
+    inset 0 1px 0 rgba(255,255,255,0.5);
+  transform: rotate(2deg);
+  position: relative;
+}
+
+.quran-card-inner {
+  height: 100%;
+  border-radius: 23px;
+  background:
+    radial-gradient(
+      circle at 50% 25%,
+      rgba(213, 185, 109, 0.13),
+      transparent 35%
+    ),
+    #173d30;
+  border: 1px solid rgba(215, 186, 105, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 35px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.quran-card-inner::before,
+.quran-card-inner::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(215, 186, 105, 0.14);
+  border-radius: 50%;
+}
+
+.quran-card-inner::before {
+  top: -100px;
+  right: -80px;
+}
+
+.quran-card-inner::after {
+  bottom: -110px;
+  left: -80px;
+}
+
+.quran-card-label {
+  color: #d6b76b;
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  font-weight: 800;
+}
+
+.quran-ornament {
+  margin: 40px 0 22px;
+  font-family: serif;
+  color: #dfc57e;
+  font-size: 46px;
+}
+
+.quran-card-inner h2 {
+  margin: 0;
+  font-family: serif;
+  font-size: 39px;
+  font-weight: 500;
+}
+
+.quran-card-inner p {
+  margin: 8px 0 0;
+  color: #b8c7bd;
+  font-size: 12px;
+}
+
+.quran-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin: 38px 0;
+}
+
+.quran-divider span {
+  flex: 1;
+  height: 1px;
+  background: rgba(214, 183, 107, 0.28);
+}
+
+.quran-divider i {
+  color: #d6b76b;
+  font-style: normal;
+  font-size: 12px;
+}
+
+.quran-card-footer {
+  display: flex;
+  gap: 30px;
+  color: #a9bbb0;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+
+.quran-card-decoration {
+  position: absolute;
+  top: 24px;
+  right: 30px;
+  z-index: 5;
+  color: white;
+  font-size: 17px;
+}
+
+/* ================= GLOW ================= */
+
+.hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(1px);
+  pointer-events: none;
+}
+
+.hero-glow-one {
+  width: 260px;
+  height: 260px;
+  background: rgba(197, 165, 86, 0.08);
+  right: 18%;
+  top: 15%;
+}
+
+.hero-glow-two {
+  width: 190px;
+  height: 190px;
+  background: rgba(39, 91, 69, 0.06);
+  left: 4%;
+  bottom: 8%;
+}
+
+/* ================= STATS ================= */
+
+.home-stats {
+  padding: 0 9%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  position: relative;
+  z-index: 5;
+}
+
+.home-stat-card {
+  background: rgba(255,255,255,0.75);
+  border: 1px solid rgba(23,61,48,0.08);
+  border-radius: 18px;
+  padding: 21px 24px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 8px 25px rgba(33,48,41,0.035);
+}
+
+.stat-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  color: #a37e36;
+  background: #f4ecd9;
+}
+
+.home-stat-card strong {
+  display: block;
+  color: #173d30;
+  font-size: 21px;
+}
+
+.home-stat-card span {
+  color: #89928c;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* ================= SECTIONS ================= */
+
+.home-hifz-section,
+.home-explorer {
+  padding: 110px 9% 0;
+}
+
+.home-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 34px;
+}
+
+.home-eyebrow {
+  color: #aa843d;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  font-weight: 800;
+}
+
+.home-section-heading h2 {
+  margin: 10px 0 0;
+  font-size: clamp(32px, 4vw, 50px);
+  line-height: 1;
+  letter-spacing: -0.045em;
+  color: #173d30;
+}
+
+.home-section-heading h2 span {
+  color: #9b783d;
+}
+
+.text-link {
+  border: 0;
+  background: transparent;
+  color: #173d30;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ================= HIFZ ================= */
+
+.home-hifz-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 18px;
+}
+
+.home-hifz-main-card,
+.home-daily-card {
+  border-radius: 25px;
+  min-height: 320px;
+}
+
+.home-hifz-main-card {
+  padding: 32px;
+  background: #173d30;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-hifz-main-card::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgba(215, 186, 105, 0.12);
+  border-radius: 50%;
+  right: -120px;
+  bottom: -130px;
+}
+
+.hifz-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hifz-card-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: rgba(213,183,107,0.13);
+  color: #d9bc74;
+}
+
+.hifz-card-top > span {
+  color: #a9bbb0;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  font-weight: 800;
+}
+
+.hifz-current {
+  margin: 38px 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.hifz-current span {
+  color: #a9bbb0;
+  font-size: 11px;
+}
+
+.hifz-current h3 {
+  margin: 8px 0 4px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.hifz-current p {
+  margin: 0;
+  color: #b9c9bf;
+  font-size: 12px;
+}
+
+.home-progress-circle {
+  width: 83px;
+  height: 83px;
+  border-radius: 50%;
+  border: 5px solid rgba(214,183,107,0.20);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-progress-circle strong {
+  font-size: 18px;
+  color: #e1c77f;
+}
+
+.home-progress-circle span {
+  font-size: 8px;
+}
+
+.home-progress-track,
+.daily-track {
+  height: 5px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.11);
+}
+
+.home-progress-track div {
+  height: 100%;
+  border-radius: inherit;
+  background: #d5b66c;
+}
+
+.continue-hifz-button {
+  margin-top: 25px;
+  padding: 12px 16px;
+  border-radius: 11px;
+  border: 0;
+  background: #e1c47a;
+  color: #173d30;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+}
+
+.hifz-empty {
+  margin-top: 42px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.hifz-empty-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  background: rgba(213,183,107,0.12);
+  color: #d5b66c;
+  display: grid;
+  place-items: center;
+}
+
+.hifz-empty h3 {
+  margin: 0 0 7px;
+  font-size: 21px;
+}
+
+.hifz-empty p {
+  margin: 0;
+  max-width: 350px;
+  color: #a9bbb0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ================= DAILY ================= */
+
+.home-daily-card {
+  background: #eee8da;
+  padding: 30px;
+  color: #173d30;
+}
+
+.daily-card-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 14px;
+  background: #fff8e7;
+  color: #a17b36;
+  display: grid;
+  place-items: center;
+}
+
+.daily-label {
+  display: block;
+  margin-top: 22px;
+  color: #9a7636;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.home-daily-card h3 {
+  margin: 10px 0;
+  font-size: 29px;
+  line-height: 1.05;
+}
+
+.home-daily-card h3 span {
+  color: #a17b36;
+}
+
+.home-daily-card > p {
+  color: #727971;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.daily-progress {
+  margin-top: 28px;
+}
+
+.daily-progress-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #788078;
+  margin-bottom: 8px;
+}
+
+.daily-progress-header strong {
+  color: #173d30;
+}
+
+.daily-track {
+  background: rgba(23,61,48,0.10);
+}
+
+.daily-track div {
+  height: 100%;
+  background: #a17b36;
+  border-radius: inherit;
+}
+
+.home-daily-card > button {
+  margin-top: 24px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #173d30;
+  font-weight: 800;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+/* ================= SEARCH ================= */
+
+.home-search {
+  max-width: 620px;
+  margin-bottom: 24px;
+  height: 52px;
+  border-radius: 15px;
+  border: 1px solid rgba(23,61,48,0.10);
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 17px;
+  color: #9ba29d;
+}
+
+.home-search input {
+  border: 0;
+  outline: 0;
+  background: transparent;
+  width: 100%;
+  color: #173d30;
+  font-size: 13px;
+}
+
+.home-search input::placeholder {
+  color: #a4aaa6;
+}
+
+/* ================= SURAH GRID ================= */
+
+.surah-home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 11px;
+}
+
+.surah-home-card {
+  min-height: 90px;
+  border: 1px solid rgba(23,61,48,0.08);
+  border-radius: 17px;
+  background: rgba(255,255,255,0.80);
+  display: grid;
+  grid-template-columns: 43px 1fr auto 20px;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 17px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.22s ease;
+}
+
+.surah-home-card:hover {
+  transform: translateY(-3px);
+  background: white;
+  border-color: rgba(161,123,54,0.22);
+  box-shadow: 0 13px 30px rgba(35,50,42,0.07);
+}
+
+.surah-number {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: #edf1ed;
+  color: #547060;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.surah-home-info strong {
+  display: block;
+  color: #173d30;
+  font-size: 13px;
+}
+
+.surah-home-info span {
+  display: block;
+  margin-top: 3px;
+  color: #9a7a43;
+  font-size: 10px;
+}
+
+.surah-home-info small {
+  display: block;
+  margin-top: 5px;
+  color: #a0a7a2;
+  font-size: 9px;
+}
+
+.surah-home-arabic {
+  font-family: serif;
+  color: #2e5544;
+  font-size: 20px;
+  direction: rtl;
+}
+
+.surah-arrow {
+  color: #b1b7b2;
+}
+
+.all-surahs-button {
+  margin: 25px auto 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  background: transparent;
+  color: #173d30;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+
+.home-footer {
+  margin-top: 120px;
+  padding: 35px 9%;
+  border-top: 1px solid rgba(23,61,48,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo strong {
+  display: block;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+}
+
+.footer-logo span {
+  display: block;
+  font-size: 8px;
+  color: #969d98;
+}
+
+.home-footer > p {
+  margin: 0;
+  color: #9da49f;
+  font-size: 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+  .home-nav {
+    padding: 0 5%;
+  }
+
+  .home-hero {
+    padding: 70px 7%;
+    grid-template-columns: 1fr;
+  }
+
+  .hero-quran-card {
+    width: min(350px, 90%);
+  }
+
+  .home-stats {
+    padding: 0 7%;
+  }
+
+  .home-hifz-section,
+  .home-explorer {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .home-hifz-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .home-nav {
+    height: 70px;
+  }
+
+  .home-nav-links {
+    display: none;
+  }
+
+  .nav-hifz-button {
+    padding: 9px 11px;
+  }
+
+  .nav-hifz-button svg {
+    display: none;
+  }
+
+  .home-hero {
+    padding: 55px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 60px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primary-home-button,
+  .secondary-home-button {
+    width: 100%;
+  }
+
+  .hero-mini-stats {
+    gap: 22px;
+  }
+
+  .home-stats {
+    grid-template-columns: 1fr;
+    padding: 0 6%;
+  }
+
+  .home-hifz-section,
+  .home-explorer {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .home-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .surah-home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .surah-home-card {
+    grid-template-columns: 40px 1fr 20px;
+  }
+
+  .surah-home-arabic {
+    display: none;
+  }
+
+  .home-footer {
+    padding: 30px 6%;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+}

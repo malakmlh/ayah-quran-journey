@@ -1,0 +1,1078 @@
+/* =====================================================
+   AYAH — QURAN READER
+   Premium Reading Experience
+===================================================== */
+
+.reader-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 15% 10%,
+      rgba(41, 112, 88, 0.08),
+      transparent 30%
+    ),
+    #f7f5ee;
+  color: #17352c;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.reader-navbar {
+  width: min(1180px, calc(100% - 40px));
+  margin: auto;
+  height: 76px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.reader-back {
+  border: none;
+  background: transparent;
+  color: #45635a;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reader-back:hover {
+  color: #176b4d;
+  transform: translateX(-3px);
+}
+
+.reader-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.reader-brand-mark {
+  width: 34px;
+  height: 34px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 11px;
+
+  background: #176b4d;
+  color: white;
+
+  box-shadow:
+    0 8px 20px rgba(23, 107, 77, 0.22);
+}
+
+.reader-nav-label {
+  font-size: 13px;
+  color: #87948f;
+  font-weight: 600;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.reader-hero {
+  width: min(1180px, calc(100% - 40px));
+  margin: 12px auto 0;
+
+  min-height: 330px;
+
+  position: relative;
+  overflow: hidden;
+
+  border-radius: 32px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #153f32 0%,
+      #1d5c46 50%,
+      #287358 100%
+    );
+
+  color: white;
+
+  box-shadow:
+    0 25px 70px rgba(25, 72, 57, 0.18);
+}
+
+.reader-hero-content {
+  position: relative;
+  z-index: 3;
+
+  min-height: 330px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 34px;
+
+  padding: 55px;
+}
+
+.reader-surah-number {
+  width: 92px;
+  height: 92px;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 28px;
+
+  background: rgba(255,255,255,0.09);
+
+  backdrop-filter: blur(10px);
+
+  font-size: 28px;
+  font-weight: 800;
+
+  color: #f4e8bd;
+}
+
+.reader-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 12px;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+
+  color: #d9e9df;
+}
+
+.reader-hero h1 {
+  margin: 0;
+
+  font-family:
+    "Noto Naskh Arabic",
+    "Amiri",
+    serif;
+
+  font-size: clamp(48px, 7vw, 76px);
+  line-height: 1.1;
+
+  font-weight: 500;
+}
+
+.reader-hero h2 {
+  margin: 8px 0 0;
+
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.reader-meaning {
+  margin: 6px 0 20px;
+
+  color: #c9ddd3;
+
+  font-size: 15px;
+}
+
+.reader-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  color: #d3e5dc;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  text-transform: capitalize;
+}
+
+.meta-dot {
+  opacity: 0.45;
+}
+
+.hero-arabic-decoration {
+  position: absolute;
+
+  right: 55px;
+  bottom: -30px;
+
+  font-size: 230px;
+  line-height: 1;
+
+  color: rgba(255,255,255,0.045);
+
+  font-family: serif;
+}
+
+.reader-hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(4px);
+}
+
+.glow-one {
+  width: 280px;
+  height: 280px;
+
+  top: -130px;
+  right: 130px;
+
+  background: rgba(125, 194, 158, 0.12);
+}
+
+.glow-two {
+  width: 220px;
+  height: 220px;
+
+  bottom: -130px;
+  left: 80px;
+
+  background: rgba(238, 211, 137, 0.08);
+}
+
+
+/* =====================================================
+   CONTROLS
+===================================================== */
+
+.reader-controls {
+  width: min(1180px, calc(100% - 40px));
+
+  margin: 24px auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.reader-control-card {
+  min-height: 78px;
+
+  padding: 15px 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  background: rgba(255,255,255,0.72);
+
+  border: 1px solid #e5e2d8;
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 30px rgba(35, 54, 47, 0.04);
+}
+
+.control-icon {
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+
+  background: #e7f2ec;
+  color: #176b4d;
+}
+
+.tafsir-icon {
+  background: #f3edda;
+  color: #96772c;
+}
+
+.control-info {
+  min-width: 130px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.control-info span {
+  color: #8a9691;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.control-info strong {
+  font-size: 13px;
+  color: #24463a;
+}
+
+.select-wrapper {
+  position: relative;
+  margin-left: auto;
+}
+
+.select-wrapper select {
+  appearance: none;
+
+  min-width: 190px;
+
+  padding: 11px 38px 11px 13px;
+
+  border: 1px solid #dedbd0;
+  border-radius: 11px;
+
+  background: #faf9f4;
+  color: #38574d;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  outline: none;
+  cursor: pointer;
+}
+
+.select-wrapper svg {
+  position: absolute;
+
+  right: 12px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  pointer-events: none;
+
+  color: #73827c;
+}
+
+
+/* =====================================================
+   READING CONTENT
+===================================================== */
+
+.reader-content {
+  width: min(980px, calc(100% - 40px));
+
+  margin: 55px auto 90px;
+}
+
+.reader-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  margin-bottom: 22px;
+}
+
+.reader-section-heading span {
+  color: #9a8861;
+
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.reader-section-heading h3 {
+  margin: 5px 0 0;
+
+  font-size: 28px;
+  letter-spacing: -0.5px;
+}
+
+.verse-count {
+  padding: 9px 14px;
+
+  border-radius: 20px;
+
+  background: #e8f1eb;
+  color: #246048;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+
+/* =====================================================
+   VERSE CARD
+===================================================== */
+
+.verse-card {
+  position: relative;
+
+  margin-bottom: 18px;
+  padding: 30px;
+
+  background: #fffefa;
+
+  border: 1px solid #e8e4d9;
+  border-radius: 24px;
+
+  box-shadow:
+    0 10px 35px rgba(32, 55, 45, 0.045);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.verse-card:hover {
+  transform: translateY(-2px);
+
+  border-color: #d8dfd9;
+
+  box-shadow:
+    0 18px 45px rgba(32, 55, 45, 0.08);
+}
+
+.verse-card-open {
+  border-color: #c7dace;
+}
+
+.verse-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.verse-number {
+  width: 38px;
+  height: 38px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: #eaf2ed;
+  color: #176b4d;
+
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.verse-key {
+  color: #a0aaa5;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* =====================================================
+   ARABIC
+===================================================== */
+
+.arabic-verse {
+  margin: 30px 0 20px;
+
+  text-align: right;
+
+  font-family:
+    "Noto Naskh Arabic",
+    "Amiri",
+    "Traditional Arabic",
+    serif;
+
+  font-size: clamp(30px, 4vw, 43px);
+
+  line-height: 2.05;
+
+  color: #183f33;
+
+  font-weight: 500;
+}
+
+
+/* =====================================================
+   TRANSLITERATION
+===================================================== */
+
+.verse-transliteration {
+  margin: 0 0 25px;
+
+  color: #7b8983;
+
+  font-size: 14px;
+  line-height: 1.7;
+
+  font-style: italic;
+}
+
+
+/* =====================================================
+   TRANSLATION
+===================================================== */
+
+.translation-block {
+  padding: 20px 22px;
+
+  border-left: 3px solid #d7c58e;
+
+  background: #faf8f0;
+
+  border-radius: 0 15px 15px 0;
+}
+
+.translation-label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #a18b54;
+
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1.8px;
+}
+
+.verse-translation {
+  margin: 0;
+
+  color: #42584f;
+
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+
+/* =====================================================
+   AUDIO
+===================================================== */
+
+.verse-audio {
+  margin-top: 22px;
+  padding: 16px;
+
+  background: #f5f8f5;
+
+  border: 1px solid #e3eae4;
+  border-radius: 16px;
+}
+
+.audio-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  margin-bottom: 13px;
+}
+
+.audio-icon {
+  width: 34px;
+  height: 34px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 10px;
+
+  background: #dcece2;
+  color: #176b4d;
+}
+
+.audio-heading div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.audio-heading strong {
+  color: #2c5143;
+  font-size: 12px;
+}
+
+.audio-heading span {
+  color: #89958f;
+  font-size: 10px;
+}
+
+.verse-audio audio {
+  display: block;
+
+  width: 100%;
+  height: 42px;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.verse-actions {
+  margin-top: 18px;
+
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tafsir-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 15px;
+
+  border: 1px solid #d8e2db;
+  border-radius: 12px;
+
+  background: #f8fbf8;
+
+  color: #27634d;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.tafsir-button:hover,
+.tafsir-button.active {
+  background: #e5f1e9;
+  border-color: #c4daca;
+}
+
+
+/* =====================================================
+   TAFSIR
+===================================================== */
+
+.tafsir-container {
+  margin-top: 20px;
+}
+
+.tafsir-content {
+  padding: 24px;
+
+  border-radius: 18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f4f7f1,
+      #faf8ef
+    );
+
+  border: 1px solid #e2e6db;
+}
+
+.tafsir-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding-bottom: 17px;
+  margin-bottom: 18px;
+
+  border-bottom: 1px solid #e2e5dc;
+}
+
+.tafsir-title-icon {
+  width: 38px;
+  height: 38px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 11px;
+
+  background: #e7f0e8;
+  color: #2b674e;
+}
+
+.tafsir-title h3 {
+  margin: 0;
+
+  color: #274a3d;
+
+  font-size: 15px;
+}
+
+.tafsir-title span {
+  color: #8b948e;
+  font-size: 11px;
+}
+
+.tafsir-text {
+  margin: 0;
+
+  color: #4c5e56;
+
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.tafsir-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 25px;
+
+  color: #64756d;
+
+  font-size: 13px;
+}
+
+.tafsir-error {
+  padding: 18px;
+
+  border-radius: 14px;
+
+  background: #fff2ef;
+  color: #914b42;
+}
+
+.tafsir-error p {
+  margin: 0 0 10px;
+}
+
+.tafsir-error button {
+  padding: 8px 12px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: #914b42;
+  color: white;
+
+  cursor: pointer;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.reader-loading {
+  min-height: 100vh;
+
+  display: grid;
+  place-items: center;
+}
+
+.reader-loader {
+  text-align: center;
+}
+
+.reader-loader-icon {
+  width: 64px;
+  height: 64px;
+
+  margin: auto auto 18px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 20px;
+
+  background: #e5f0e9;
+  color: #176b4d;
+}
+
+.reader-loader h2 {
+  margin: 0 0 7px;
+  color: #25473c;
+}
+
+.reader-loader p {
+  margin: 0 0 18px;
+  color: #8b9691;
+  font-size: 13px;
+}
+
+.reader-spinner {
+  animation: readerSpin 1s linear infinite;
+}
+
+@keyframes readerSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.reader-error-page {
+  width: min(500px, calc(100% - 40px));
+
+  margin: 120px auto;
+
+  padding: 40px;
+
+  text-align: center;
+
+  background: #fffefa;
+
+  border: 1px solid #e7e3d8;
+  border-radius: 25px;
+}
+
+.reader-error-icon {
+  width: 58px;
+  height: 58px;
+
+  margin: 0 auto 18px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 18px;
+
+  background: #fff0ed;
+  color: #9b5148;
+}
+
+.reader-error-page h2 {
+  margin: 0 0 10px;
+}
+
+.reader-error-page p {
+  color: #7d8983;
+  line-height: 1.7;
+}
+
+.reader-primary-button {
+  margin-top: 15px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 12px 17px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #176b4d;
+  color: white;
+
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+
+/* =====================================================
+   EMPTY
+===================================================== */
+
+.empty-verses {
+  padding: 60px;
+
+  text-align: center;
+
+  border: 1px dashed #d5ddd7;
+  border-radius: 20px;
+
+  color: #8b9691;
+}
+
+.empty-verses svg {
+  margin-bottom: 10px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.reader-footer {
+  width: min(1180px, calc(100% - 40px));
+
+  margin: auto;
+
+  padding: 35px 0 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border-top: 1px solid #e5e2d9;
+
+  color: #87928d;
+}
+
+.reader-footer strong {
+  color: #315a49;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.reader-footer span {
+  font-size: 12px;
+}
+
+.footer-symbol {
+  color: #b79b56;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 800px) {
+
+  .reader-navbar {
+    width: calc(100% - 28px);
+    height: 65px;
+  }
+
+  .reader-nav-label {
+    display: none;
+  }
+
+  .reader-hero,
+  .reader-controls,
+  .reader-content {
+    width: calc(100% - 28px);
+  }
+
+  .reader-hero-content {
+    min-height: 300px;
+
+    padding: 35px 25px;
+
+    align-items: flex-start;
+    flex-direction: column;
+
+    gap: 20px;
+  }
+
+  .reader-surah-number {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 18px;
+
+    font-size: 18px;
+  }
+
+  .reader-hero h1 {
+    font-size: 52px;
+  }
+
+  .reader-hero h2 {
+    font-size: 20px;
+  }
+
+  .reader-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .reader-control-card {
+    align-items: flex-start;
+  }
+
+  .control-info {
+    flex: 1;
+  }
+
+  .select-wrapper select {
+    min-width: 145px;
+    max-width: 180px;
+  }
+
+  .verse-card {
+    padding: 22px 18px;
+    border-radius: 20px;
+  }
+
+  .arabic-verse {
+    font-size: 29px;
+    line-height: 2;
+  }
+
+  .reader-section-heading h3 {
+    font-size: 23px;
+  }
+
+  .hero-arabic-decoration {
+    right: -15px;
+    font-size: 170px;
+  }
+}
+
+
+@media (max-width: 520px) {
+
+  .reader-control-card {
+    flex-wrap: wrap;
+  }
+
+  .select-wrapper {
+    width: 100%;
+    margin-left: 56px;
+  }
+
+  .select-wrapper select {
+    width: 100%;
+    max-width: none;
+  }
+
+  .reader-hero {
+    border-radius: 25px;
+  }
+
+  .reader-hero-content {
+    min-height: 330px;
+  }
+
+  .reader-hero h1 {
+    font-size: 44px;
+  }
+
+  .arabic-verse {
+    font-size: 26px;
+  }
+
+  .verse-translation {
+    font-size: 14px;
+  }
+
+  .reader-section-heading {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .verse-count {
+    white-space: nowrap;
+  }
+
+  .reader-footer {
+    flex-direction: column;
+  }
+}

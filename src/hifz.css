@@ -1,0 +1,1338 @@
+/* =========================================================
+   AYAH HIFZ — PREMIUM DASHBOARD
+========================================================= */
+
+.hifz-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 5% 5%,
+      rgba(45, 117, 88, 0.08),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 95% 25%,
+      rgba(194, 164, 91, 0.07),
+      transparent 25%
+    ),
+    #f7f5ee;
+
+  color: #183c31;
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  padding-bottom: 80px;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.hifz-header {
+  width: min(1180px, calc(100% - 40px));
+  margin: auto;
+
+  padding-top: 28px;
+}
+
+
+/* BACK */
+
+.back-button {
+  border: none;
+  background: transparent;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #63766d;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.back-button:hover {
+  color: #176b4d;
+  transform: translateX(-3px);
+}
+
+
+/* =========================================================
+   MAIN HERO
+========================================================= */
+
+.hifz-title {
+  position: relative;
+  overflow: hidden;
+
+  margin-top: 20px;
+
+  min-height: 245px;
+
+  padding: 42px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 26px;
+
+  border-radius: 30px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #153f32 0%,
+      #1c5a45 55%,
+      #287358 100%
+    );
+
+  color: white;
+
+  box-shadow:
+    0 25px 65px rgba(25, 72, 57, 0.18);
+}
+
+.hifz-title::after {
+  content: "۞";
+
+  position: absolute;
+
+  right: 35px;
+  bottom: -50px;
+
+  font-family: serif;
+
+  font-size: 230px;
+
+  color: rgba(255,255,255,0.045);
+}
+
+.hifz-icon {
+  position: relative;
+  z-index: 2;
+
+  width: 80px;
+  height: 80px;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 25px;
+
+  background: rgba(255,255,255,0.1);
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  color: #f1e5bb;
+
+  backdrop-filter: blur(10px);
+}
+
+.hifz-title > div:last-child {
+  position: relative;
+  z-index: 2;
+}
+
+.section-label {
+  display: block;
+
+  color: #a99967;
+
+  font-size: 10px;
+  font-weight: 900;
+
+  letter-spacing: 2.2px;
+}
+
+.hifz-title .section-label {
+  color: #d5e5dc;
+}
+
+.hifz-title h1 {
+  margin: 8px 0 8px;
+
+  font-size: clamp(29px, 4vw, 44px);
+
+  line-height: 1.1;
+
+  letter-spacing: -1.2px;
+
+  font-weight: 800;
+}
+
+.hifz-title p {
+  margin: 0;
+
+  max-width: 500px;
+
+  color: #c6dcd1;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   XP + STREAK
+========================================================= */
+
+.hifz-xp-badge,
+.hifz-streak-badge {
+  position: relative;
+  z-index: 4;
+
+  display: inline-flex;
+  align-items: center;
+
+  margin-top: 20px;
+  margin-right: 8px;
+
+  padding: 8px 13px;
+
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.09);
+
+  border: 1px solid rgba(255,255,255,0.14);
+
+  color: #f3ead0;
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   DAILY CHALLENGE
+========================================================= */
+
+.daily-challenge {
+  position: relative;
+
+  margin-top: 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 23px 25px;
+
+  background: #fffefa;
+
+  border: 1px solid #e7e3d8;
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 10px 35px rgba(32, 55, 45, 0.045);
+}
+
+.daily-challenge-icon {
+  width: 52px;
+  height: 52px;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 16px;
+
+  background: #f4edd9;
+
+  font-size: 23px;
+}
+
+.daily-challenge-content {
+  flex: 1;
+}
+
+.daily-challenge h3 {
+  margin: 5px 0 3px;
+
+  color: #27493d;
+
+  font-size: 17px;
+}
+
+.daily-challenge p {
+  margin: 0;
+
+  color: #8a9690;
+
+  font-size: 12px;
+}
+
+.daily-challenge-progress {
+  margin-top: 13px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.daily-challenge-bar {
+  flex: 1;
+
+  height: 8px;
+
+  overflow: hidden;
+
+  background: #e9eee9;
+
+  border-radius: 20px;
+}
+
+.daily-challenge-bar span {
+  display: block;
+
+  height: 100%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      #176b4d,
+      #3c8b68
+    );
+
+  transition: width 0.4s ease;
+}
+
+.daily-challenge-progress strong {
+  color: #286149;
+
+  font-size: 11px;
+}
+
+.daily-challenge small {
+  display: block;
+
+  margin-top: 8px;
+
+  color: #9a8861;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.daily-challenge-complete {
+  margin-top: 10px;
+
+  color: #27714f;
+
+  font-size: 11px;
+  font-weight: 900;
+}
+
+
+/* =========================================================
+   REVIEW QUEUE
+========================================================= */
+
+.review-queue-summary {
+  margin-top: 18px;
+
+  padding: 22px 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eef5ef,
+      #f8f5ea
+    );
+
+  border: 1px solid #dce6dd;
+
+  border-radius: 22px;
+}
+
+.review-queue-summary h3 {
+  margin: 6px 0;
+
+  font-size: 17px;
+
+  color: #285342;
+}
+
+.review-queue-summary p {
+  margin: 0;
+
+  color: #7d8d85;
+
+  font-size: 12px;
+}
+
+.review-queue-icon {
+  width: 56px;
+  height: 56px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 17px;
+
+  background: #dcebe0;
+
+  color: #287050;
+}
+
+
+/* =========================================================
+   BADGES
+========================================================= */
+
+.hifz-badges {
+  margin-top: 28px;
+}
+
+.hifz-badges h3 {
+  margin: 0 0 13px;
+
+  color: #294c40;
+
+  font-size: 16px;
+}
+
+.badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.badge-item {
+  padding: 9px 13px;
+
+  border-radius: 20px;
+
+  background: #fffefa;
+
+  border: 1px solid #e3dfd4;
+
+  color: #52665d;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  box-shadow:
+    0 4px 15px rgba(30, 50, 42, 0.03);
+}
+
+
+/* =========================================================
+   SURAH SELECTION
+========================================================= */
+
+.hifz-selection {
+  width: min(1180px, calc(100% - 40px));
+
+  margin: 48px auto 0;
+}
+
+.hifz-intro {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  margin-bottom: 20px;
+}
+
+.hifz-intro > svg {
+  width: 44px;
+  height: 44px;
+
+  padding: 11px;
+
+  border-radius: 14px;
+
+  background: #e6f1e9;
+
+  color: #176b4d;
+}
+
+.hifz-intro h2 {
+  margin: 0;
+
+  color: #274a3d;
+
+  font-size: 24px;
+
+  letter-spacing: -0.5px;
+}
+
+.hifz-intro p {
+  margin: 4px 0 0;
+
+  color: #87938d;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   SURAH GRID
+========================================================= */
+
+.hifz-surah-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 13px;
+}
+
+.hifz-surah-card {
+  position: relative;
+
+  min-height: 150px;
+
+  padding: 19px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  text-align: left;
+
+  border: 1px solid #e5e1d7;
+
+  border-radius: 19px;
+
+  background: #fffefa;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 25px rgba(30, 50, 42, 0.035);
+
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.hifz-surah-card:hover {
+  transform: translateY(-4px);
+
+  border-color: #c6d9cc;
+
+  box-shadow:
+    0 16px 35px rgba(30, 70, 52, 0.09);
+}
+
+.hifz-card-number {
+  width: 33px;
+  height: 33px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 11px;
+
+  background: #e9f2ec;
+
+  color: #28664e;
+
+  font-size: 11px;
+
+  font-weight: 900;
+}
+
+.hifz-card-info {
+  margin-top: 14px;
+}
+
+.hifz-card-info h3 {
+  margin: 0;
+
+  color: #275142;
+
+  font-family:
+    "Noto Naskh Arabic",
+    "Amiri",
+    serif;
+
+  font-size: 24px;
+
+  font-weight: 500;
+}
+
+.hifz-card-info strong {
+  display: block;
+
+  margin-top: 2px;
+
+  color: #425d53;
+
+  font-size: 12px;
+}
+
+.hifz-card-info span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #9aa39f;
+
+  font-size: 10px;
+}
+
+.hifz-card-progress {
+  width: 100%;
+
+  margin-top: auto;
+
+  padding-top: 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.mini-progress {
+  flex: 1;
+
+  height: 5px;
+
+  overflow: hidden;
+
+  background: #e8ede9;
+
+  border-radius: 20px;
+}
+
+.mini-progress span {
+  display: block;
+
+  height: 100%;
+
+  border-radius: inherit;
+
+  background: #2f805f;
+}
+
+.hifz-card-progress small {
+  color: #829089;
+
+  font-size: 9px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   WORKSPACE
+========================================================= */
+
+.hifz-workspace {
+  width: min(1000px, calc(100% - 40px));
+
+  margin: 45px auto 0;
+}
+
+
+/* =========================================================
+   SURAH HEADER
+========================================================= */
+
+.hifz-surah-header {
+  position: relative;
+
+  min-height: 240px;
+
+  padding: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  overflow: hidden;
+
+  border-radius: 29px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #153f32,
+      #22684f
+    );
+
+  color: white;
+
+  box-shadow:
+    0 22px 55px rgba(27, 72, 56, 0.15);
+}
+
+.hifz-surah-header::after {
+  content: "۞";
+
+  position: absolute;
+
+  right: 15px;
+  bottom: -65px;
+
+  font-family: serif;
+
+  font-size: 250px;
+
+  color: rgba(255,255,255,0.04);
+}
+
+.hifz-surah-header > div:first-child {
+  position: relative;
+  z-index: 2;
+}
+
+.hifz-surah-header .section-label {
+  color: #cfe0d7;
+}
+
+.hifz-surah-header h2 {
+  margin: 9px 0 0;
+
+  font-family:
+    "Noto Naskh Arabic",
+    "Amiri",
+    serif;
+
+  font-size: 55px;
+
+  line-height: 1.1;
+
+  font-weight: 500;
+}
+
+.hifz-surah-header h3 {
+  margin: 5px 0;
+
+  font-size: 21px;
+}
+
+.hifz-surah-header p {
+  margin: 7px 0 0;
+
+  color: #c7dcd2;
+
+  font-size: 12px;
+
+  text-transform: capitalize;
+}
+
+
+/* =========================================================
+   PROGRESS CIRCLE
+========================================================= */
+
+.hifz-progress-circle {
+  position: relative;
+  z-index: 3;
+
+  width: 125px;
+  height: 125px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 7px solid rgba(255,255,255,0.12);
+
+  background: rgba(255,255,255,0.07);
+
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(10px);
+}
+
+.hifz-progress-circle strong {
+  font-size: 28px;
+
+  color: #f3e8c3;
+}
+
+.hifz-progress-circle span {
+  margin-top: 3px;
+
+  color: #c7dcd2;
+
+  font-size: 10px;
+}
+
+
+/* =========================================================
+   PROGRESS BAR
+========================================================= */
+
+.hifz-progress-section {
+  margin: 20px 0 25px;
+
+  padding: 20px 22px;
+
+  border-radius: 18px;
+
+  background: #fffefa;
+
+  border: 1px solid #e5e2d8;
+}
+
+.progress-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 11px;
+
+  color: #50675d;
+
+  font-size: 11px;
+}
+
+.progress-label span {
+  color: #87958e;
+}
+
+.hifz-progress-bar {
+  height: 8px;
+
+  overflow: hidden;
+
+  background: #e6ece8;
+
+  border-radius: 20px;
+}
+
+.hifz-progress-bar span {
+  display: block;
+
+  height: 100%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      #176b4d,
+      #4a9270
+    );
+
+  transition: width 0.4s ease;
+}
+
+
+/* =========================================================
+   CONGRATULATIONS
+========================================================= */
+
+.congratulations {
+  margin-bottom: 20px;
+
+  padding: 23px;
+
+  display: flex;
+  align-items: center;
+  gap: 17px;
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f4edcf,
+      #fbf8eb
+    );
+
+  border: 1px solid #e6dbb3;
+}
+
+.congratulations-icon {
+  width: 53px;
+  height: 53px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 16px;
+
+  background: #eadcae;
+
+  font-size: 23px;
+}
+
+.congratulations h2 {
+  margin: 0;
+
+  color: #705d2d;
+
+  font-size: 20px;
+}
+
+.congratulations p {
+  margin: 4px 0 9px;
+
+  color: #8a7b52;
+
+  font-size: 12px;
+}
+
+.completion-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 7px 10px;
+
+  border-radius: 12px;
+
+  background: #fff9df;
+
+  color: #806a31;
+
+  font-size: 10px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   AYAH LIST
+========================================================= */
+
+.hifz-ayah-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+.hifz-ayah {
+  padding: 24px;
+
+  display: grid;
+
+  grid-template-columns: 42px 1fr;
+
+  gap: 18px;
+
+  border-radius: 21px;
+
+  background: #fffefa;
+
+  border: 1px solid #e6e2d8;
+
+  box-shadow:
+    0 8px 28px rgba(30, 50, 42, 0.035);
+
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.hifz-ayah.memorized {
+  border-color: #c8ddcf;
+
+  background:
+    linear-gradient(
+      135deg,
+      #fffefa,
+      #f3f9f4
+    );
+}
+
+.hifz-ayah-number {
+  width: 42px;
+  height: 42px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+
+  background: #e8f1eb;
+
+  color: #246148;
+
+  font-size: 12px;
+
+  font-weight: 900;
+}
+
+.hifz-ayah-info > span {
+  display: block;
+
+  margin-bottom: 13px;
+
+  color: #9a8861;
+
+  font-size: 9px;
+
+  font-weight: 900;
+
+  letter-spacing: 1.4px;
+
+  text-transform: uppercase;
+}
+
+.hifz-arabic {
+  direction: rtl;
+  text-align: right;
+
+  color: #183e32;
+
+  font-family:
+    "Noto Naskh Arabic",
+    "Amiri",
+    serif;
+
+  font-size: 30px;
+
+  line-height: 1.9;
+}
+
+.hifz-transliteration {
+  margin-top: 9px;
+
+  color: #8a9690;
+
+  font-size: 12px;
+
+  line-height: 1.7;
+
+  font-style: italic;
+}
+
+
+/* =========================================================
+   AYAH ACTIONS
+========================================================= */
+
+.hifz-ayah-actions {
+  grid-column: 2;
+
+  margin-top: 5px;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.hifz-ayah-actions audio {
+  width: 100%;
+
+  height: 38px;
+
+  margin-bottom: 5px;
+}
+
+.memorize-button,
+.review-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  padding: 10px 13px;
+
+  border-radius: 11px;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.memorize-button {
+  border: 1px solid #c9ddd0;
+
+  background: #edf5ef;
+
+  color: #276149;
+}
+
+.memorize-button:hover {
+  background: #deeee3;
+}
+
+.memorize-button.checked {
+  background: #176b4d;
+
+  border-color: #176b4d;
+
+  color: white;
+}
+
+.review-button {
+  border: 1px solid #ded7bf;
+
+  background: #f7f3e7;
+
+  color: #806b37;
+}
+
+.review-button:hover {
+  background: #eee7d2;
+}
+
+.review-button.reviewed {
+  background: #e6f1e9;
+
+  border-color: #c7ddcf;
+
+  color: #2a7251;
+}
+
+.review-status {
+  width: 100%;
+
+  color: #438063;
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   MESSAGES
+========================================================= */
+
+.hifz-message {
+  width: min(600px, calc(100% - 40px));
+
+  margin: 50px auto;
+
+  padding: 30px;
+
+  text-align: center;
+
+  background: #fffefa;
+
+  border: 1px solid #e5e2d8;
+
+  border-radius: 20px;
+
+  color: #7c8983;
+
+  font-size: 13px;
+}
+
+.hifz-error {
+  width: min(700px, calc(100% - 40px));
+
+  margin: 25px auto;
+
+  padding: 16px 20px;
+
+  border-radius: 14px;
+
+  background: #fff1ee;
+
+  border: 1px solid #f0d4ce;
+
+  color: #914e45;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 950px) {
+
+  .hifz-surah-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .hifz-header,
+  .hifz-selection,
+  .hifz-workspace {
+    width: calc(100% - 28px);
+  }
+
+  .hifz-title {
+    padding: 30px 24px;
+
+    min-height: 260px;
+
+    align-items: flex-start;
+  }
+
+  .hifz-icon {
+    width: 58px;
+    height: 58px;
+
+    border-radius: 18px;
+  }
+
+  .hifz-title {
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  .hifz-title h1 {
+    font-size: 30px;
+  }
+
+  .hifz-title::after {
+    right: -30px;
+    font-size: 180px;
+  }
+
+  .daily-challenge,
+  .review-queue-summary {
+    align-items: flex-start;
+  }
+
+  .hifz-surah-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .hifz-surah-header {
+    padding: 28px;
+
+    min-height: 220px;
+  }
+
+  .hifz-surah-header h2 {
+    font-size: 45px;
+  }
+
+  .hifz-progress-circle {
+    width: 95px;
+    height: 95px;
+  }
+
+  .hifz-progress-circle strong {
+    font-size: 22px;
+  }
+
+  .hifz-ayah {
+    padding: 20px;
+
+    grid-template-columns: 36px 1fr;
+
+    gap: 13px;
+  }
+
+  .hifz-ayah-number {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hifz-arabic {
+    font-size: 25px;
+  }
+
+  .hifz-ayah-actions {
+    grid-column: 2;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .hifz-surah-grid {
+    grid-template-columns: 1fr 1fr;
+
+    gap: 9px;
+  }
+
+  .hifz-surah-card {
+    min-height: 140px;
+
+    padding: 15px;
+  }
+
+  .hifz-card-info h3 {
+    font-size: 21px;
+  }
+
+  .hifz-card-info strong {
+    font-size: 10px;
+  }
+
+  .hifz-surah-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hifz-progress-circle {
+    position: absolute;
+
+    right: 20px;
+    top: 20px;
+  }
+
+  .daily-challenge {
+    padding: 18px;
+  }
+
+  .review-queue-summary {
+    padding: 18px;
+  }
+
+  .hifz-ayah {
+    grid-template-columns: 1fr;
+  }
+
+  .hifz-ayah-number {
+    width: 35px;
+    height: 35px;
+  }
+
+  .hifz-ayah-actions {
+    grid-column: 1;
+  }
+
+  .hifz-arabic {
+    font-size: 24px;
+  }
+
+}
